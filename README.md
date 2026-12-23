@@ -15,7 +15,7 @@
 
 ## Now
 
-- **Carnegie Mellon University, Heinz College.** MS Public Policy & Management, Data Analytics, with a concentration in AI Management. GPA 3.94, expected May 2027.
+- **Carnegie Mellon University, Heinz College.** MS Public Policy & Management, Data Analytics, with a concentration in AI Management. Cumulative QPA 4.00, expected May 2027.
 - **Teaching assistant** for 90-710 Applied Economic Analysis and 94-844 Generative AI Lab.
 - **Summer 2026 · Urban Redevelopment Authority of Pittsburgh.** Built an in-house geospatial monitoring platform that replaced a $15,000-a-year survey subscription, then handed the GIS team an agent-ready repo so they can keep shipping without a dedicated engineer.
 - **2018 to 2025 · Telkomsel**, Southeast Asia's largest telco (170M users). Built the data team behind a USD 11M-a-year insights line, cut mobility pipeline delivery from 4 days to 16 hours, and shipped econometric models behind a 6% revenue lift.
